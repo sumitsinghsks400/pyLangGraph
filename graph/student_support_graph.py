@@ -38,5 +38,5 @@ def build_graph():
     builder.add_edge("answer", END)
 
     return builder.compile()
-
+# create object of builder_graph()
 graph = build_graph()
